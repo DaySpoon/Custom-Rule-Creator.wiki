@@ -1,1 +1,0 @@
-# Custom-Rule-Creator wiki
