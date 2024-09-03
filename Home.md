@@ -1,1 +1,1 @@
-Welcome to the Custom-Rule-Creator wiki!
+# Custom-Rule-Creator wiki
